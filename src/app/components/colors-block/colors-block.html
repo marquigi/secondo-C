@@ -1,0 +1,14 @@
+<!-- Mostra un blocco colore solo se 'color' esiste -->
+@if (color) {
+<div class="p-4" [style.background-color]="color.hex" style="cursor: pointer;" (click)="coloreCliccato()"
+    [ngClass]="{ selected : color.active }">
+    <!-- imposta il colore di sfondo prendendo il valore 'hex' -->
+    <!-- cambia il cursore in "mano" per indicare che è cliccabile -->
+    <!-- al click viene richiamato il metodo 'coloreCliccato()' -->
+    <!-- aggiunge la classe 'selected' se 'active' è true -->
+
+
+    <!-- Mostra il nome del colore all’interno del blocco -->
+    <h3>{{ color.name }}</h3>
+</div>
+}

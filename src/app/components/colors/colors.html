@@ -1,0 +1,10 @@
+<div class="d-flex gap-2">
+    <!-- Ciclo che scorre tutti i colori presenti nell'array 'colors' -->
+    @for (c of colors; track $index) {
+    <!-- Per ogni colore crea un componente 'app-colors-block' -->
+    <!-- Passa il singolo colore 'c' come input al componente figlio -->
+    <!-- Quando viene selezionato un colore nel figlio, scatena l'evento 'onColorSelected' -->
+    <!-- L'evento richiama la funzione 'rendiColoreAttivo($event)' nel componente padre -->
+    <app-colors-block [color]="c" (onColorSelected)="rendiColoreAttivo($event)"></app-colors-block>
+    }
+</div>
